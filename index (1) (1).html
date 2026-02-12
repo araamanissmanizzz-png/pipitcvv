@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Pipit Rahma</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #ffe6f0, #fff);
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      background: rgba(255,255,255,0.8);
+      backdrop-filter: blur(6px);
+      animation: fadeIn 2s ease;
+    }
+
+    header h1 {
+      font-size: 36px;
+      color: #d63384;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 18px;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+      animation: slideUp 1.5s ease;
+    }
+
+    h2 {
+      color: #d63384;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #f8bbd0;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      margin-top: 15px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    a {
+      color: #d63384;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #fff;
+      margin-top: 40px;
+    }
+
+    /* Animasi bunga jatuh */
+    .flower {
+      position: fixed;
+      top: -50px;
+      font-size: 24px;
+      animation: fall linear infinite;
+      z-index: 0;
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(110vh) rotate(360deg);
+      }
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+
+    @keyframes slideUp {
+      from {opacity: 0; transform: translateY(40px);} 
+      to {opacity: 1; transform: translateY(0);} 
+    }
+  
+
+/* Foto profil + bingkai bunga */
+.profile-pic {
+  width: 180px;
+  height: 180px;
+  margin: 0 auto 15px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 5px solid #f8bbd0;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  position: relative;
+  transition: transform 0.4s ease;
+}
+
+/* efek zoom saat disentuh mouse */
+.profile-pic:hover {
+  transform: scale(1.08);
+}
+
+.profile-pic img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* bunga dekorasi di sekitar foto */
+.profile-pic::before,
+.profile-pic::after {
+  content: "🌸";
+  position: absolute;
+  font-size: 22px;
+  animation: floatFlower 3s ease-in-out infinite;
+}
+
+.profile-pic::before {
+  top: -10px;
+  left: -10px;
+}
+
+.profile-pic::after {
+  bottom: -10px;
+  right: -10px;
+  animation-delay: 1.5s;
+}
+
+@keyframes floatFlower {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+</style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+  <div class="profile-pic">
+    <img src="pipit.jpg.jpeg" alt="Foto Profil">
+  </div>
+  <h1>Pipit Rahma Mufvida</h1>
+  <p>Siswa SMK Teknik Grafika | Desain Grafis</p>
+</header>
+
+<section>
+  <h2>Profil</h2>
+  <div class="card">
+    <p>Saya adalah siswa SMK yang memiliki minat di bidang desain grafis dan percetakan. Saya memiliki pengalaman Praktik Kerja Lapangan (PKL) di industri percetakan serta mampu bekerja secara teliti dan bertanggung jawab.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Pendidikan</h2>
+  <div class="card">
+    <p><strong>SD:</strong> Madrasah Ibtidaiyah Nurul Falah (2013 – 2019)</p>
+    <p><strong>SMP:</strong>SMP Mutiara Bangsa  (2019 – 2023)</p>
+    <p><strong>SMK:</strong> SMK Grafika Desa Putera – Teknik Grafika (2023 – 2026)</p>
+  </div>
+</section>
+
+<section>
+  <h2>Pengalaman PKL</h2>
+  <div class="card">
+    <p><strong>PT. Bintang Sempurna</strong></p>
+    <p>Selama melaksanakan Praktik Kerja Lapangan (PKL) di PT. Bintang Sempurna, saya memperoleh banyak pengalaman dan pengetahuan di bidang cetak digital, cetak offset, serta pra-cetak. Saya ditempatkan di beberapa bagian produksi, seperti Computer To Plate (CTP), HP Indigo 5900 dan 7900, Epson Surecolour, cutting JWEI, flatbed, dan Quality Control (QC). Melalui penempatan ini, saya dapat memahami alur kerja industri percetakan secara langsung.</p>
+
+    <p>Di bagian cetak digital, saya belajar mengoperasikan mesin Indigo mulai dari menyiapkan file, mengatur bahan cetak, hingga memastikan hasil cetakan sesuai standar kualitas. Saya juga mempelajari pentingnya ketelitian dalam memeriksa hasil cetak agar tidak terjadi kesalahan produksi. Pada bagian CTP, saya mempelajari proses pra-cetak seperti melakukan layout, penyinaran pelat menggunakan mesin PlateRite 8600, serta pelapisan pelat dengan cairan gom sebelum digunakan pada mesin offset.</p>
+
+    <p>Selain keterampilan teknis, saya juga belajar tentang kedisiplinan waktu, tanggung jawab terhadap pekerjaan, serta kerja sama dengan rekan kerja di lingkungan industri. Pengalaman PKL ini membantu saya mengaplikasikan ilmu yang dipelajari di sekolah ke dalam praktik nyata, sekaligus menambah wawasan tentang dunia kerja di bidang grafika. Pengalaman tersebut menjadi bekal penting bagi saya untuk meningkatkan keterampilan dan mempersiapkan diri menghadapi dunia kerja di masa depan.</p>
+  </div>
+</section>
+
+<section>
+<h2>Kontak</h2>
+<div class="card">
+
+<p><i class="fa-solid fa-envelope"></i>
+<a href="mailto:rahmamufvidapipit@gmail.com" target="email"> rahmamufvidapipit@gmail.com</a></p>
+
+<p><i class="fa-brands fa-whatsapp"></i>
+<a href="https://wa.me/qr/H4KUYSZBXXOJK1" target="_WhatsApp"> WhatsApp</a></p>
+
+<p><i class="fa-brands fa-instagram"></i>
+<a href="https://www.instagram.com/bullpunch_1?igsh=Ym1jb2l2YnFoNW8z" target="_instagram"> @bullpunch_1</a></p>
+
+<p><i class="fa-solid fa-location-dot"></i>
+<a href="https://maps.app.goo.gl/7VQZRvmSq4ooYV8J7?g_st=aw" target="_location"> Lihat Alamat</a></p>
+
+</div>
+</section>
+
+<footer>
+  <p>© 2026 CV Online</p>
+</footer>
+
+<script>
+  // Membuat bunga jatuh
+  function createFlower() {
+    const flower = document.createElement('div');
+    flower.classList.add('flower');
+    flower.innerHTML = '🌸';
+    flower.style.left = Math.random() * window.innerWidth + 'px';
+    flower.style.animationDuration = (5 + Math.random() * 5) + 's';
+    document.body.appendChild(flower);
+
+    setTimeout(() => {
+      flower.remove();
+    }, 10000);
+  }
+
+  setInterval(createFlower, 400);
+</script>
+
+</body>
+</html>
